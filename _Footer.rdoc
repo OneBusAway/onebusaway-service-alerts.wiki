@@ -1,0 +1,16 @@
+``<html dir="ltr" class="esriLtr en-us en dj_webkit dj_chrome dj_android dj_contentbox" lang="en-us">
+ <head> 
+  <meta http-equiv="content-type" content="text/html; charset=utf-8"> 
+  <meta name="viewport" content="width=device-width"> 
+  <link rel="stylesheet" href="https://cdn-a.arcgis.com/cdn/190FA62/js/calcite-web/dist/css/calcite-web-no-fonts.min.css"> 
+  <link rel="stylesheet" type="text/css" href="https://cdn-a.arcgis.com/cdn/190FA62/js/arcgis-components/dist/ItemBrowser/index.css"> 
+  <link rel="stylesheet" href="https://cdn-a.arcgis.com/cdn/190FA62/js/arcgisonline/css/app.css"> 
+  <link rel="stylesheet" href="https://cdn-a.arcgis.com/cdn/190FA62/js/arcgisonline/pages/mobilemap/widgets/css/mobilemap.css"> 
+ </head> 
+ <body> 
+  <div class="loader is-active padding-leader-5 padding-trailer-5 js-page-loader"> 
+   <div class="loader-bars"></div> 
+   <div class="loader-text"></div> 
+  </div> 
+ </body>
+</html>* ``C<C<C<I<C<C<++++>>>>>>``
